@@ -1,0 +1,1 @@
+[https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-travel-weather-planner/build-a-travel-weather-planner](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-travel-weather-planner/build-a-travel-weather-planner)
