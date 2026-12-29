@@ -1,0 +1,1 @@
+[https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-discount-calculator/build-a-discount-calculator](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-discount-calculator/build-a-discount-calculator)
